@@ -1,0 +1,29 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyc.*
+
+# Pytest
+.pytest_cache/
+
+# Local test temp files
+data/test_tmp/
+
+# Local SQLite databases
+data/app.db
+*.db
+*.db-journal
+
+# Coverage / misc
+.coverage
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
+
+# Local environment secrets
+.env

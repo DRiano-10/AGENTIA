@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+yfinance
+httpx
+pydantic
+cvxpy
+pytest
+python-dotenv
+plotly
